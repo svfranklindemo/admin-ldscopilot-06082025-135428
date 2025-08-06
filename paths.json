@@ -1,7 +1,19 @@
 {
-  "mappings": [
-    "/content/pbakliwal/eds-crosswalk-source/:/",
-    "/content/pbakliwal/eds-crosswalk-source/metadata.json:/metadata.json",
-    "/content/pbakliwal/eds-crosswalk-source/redirects.json:/redirects.json"
-  ]
+    "mappings": [
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/:/",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/configuration:/.helix/config.json",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/metadata:/metadata.json",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/configs:/configs.json",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/configs-stage:/configs-stage.json",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/configs-dev:/configs-dev.json",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/redirects:/redirects.json",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/placeholders:/placeholders.json",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/products/recommended-products:/products/recommended-products.json",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/enrichment/enrichment:/enrichment/enrichment.json",
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768/images/products/:/images/products/"
+    ],
+    "includes": [
+      "/content/admin/a06252c5-4906-4665-9e7c-c5fc644c8768",
+      "/content/dam/citisignal/images/products/"
+    ]
 }
